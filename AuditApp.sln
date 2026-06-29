@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuditApp.Api", "AuditApp.Api\AuditApp.Api.csproj", "{E1278AB6-FCD3-4B7F-969F-928C84D71E19}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuditApp.Tests", "AuditApp.Tests\AuditApp.Tests.csproj", "{DEF3026C-0306-499F-9C05-0B12C2B4ACED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E1278AB6-FCD3-4B7F-969F-928C84D71E19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1278AB6-FCD3-4B7F-969F-928C84D71E19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1278AB6-FCD3-4B7F-969F-928C84D71E19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1278AB6-FCD3-4B7F-969F-928C84D71E19}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DEF3026C-0306-499F-9C05-0B12C2B4ACED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEF3026C-0306-499F-9C05-0B12C2B4ACED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEF3026C-0306-499F-9C05-0B12C2B4ACED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEF3026C-0306-499F-9C05-0B12C2B4ACED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

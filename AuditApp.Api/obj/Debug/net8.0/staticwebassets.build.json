@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "yAWsWvNJ9qXNGVu/hpR8k/bZapL5e5khDaZaUGZoEzU=",
+  "Source": "AuditApp.Api",
+  "BasePath": "_content/AuditApp.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

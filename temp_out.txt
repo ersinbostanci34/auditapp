@@ -1,0 +1,13 @@
+Sheets and worksheet files:
+- ÖZET-DEPARTMAN: worksheets/sheet1.xml
+- ÖZET-HÝZMET: worksheets/sheet2.xml
+- ÖZET-AKSÝYONPLANI: worksheets/sheet3.xml
+- OPERASYONEL LÝDERLÝK: worksheets/sheet4.xml
+- KURUMSAL KÝMLÝK: worksheets/sheet5.xml
+- ANA GÝRÝÞ: worksheets/sheet6.xml
+- LOBÝ_BAGAJHÝZM: worksheets/sheet7.xml
+- RESEPSÝYON-SANTRAL: worksheets/sheet8.xml
+- ASANSÖR: worksheets/sheet9.xml
+- TUVALETLER: worksheets/sheet10.xml
+
+=== ÖZET-DEPARTMAN (worksheets/sheet1.xml)
